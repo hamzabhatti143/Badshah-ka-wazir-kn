@@ -1,0 +1,130 @@
+{
+  "PVCHU": {
+    "room_code": "PVCHU",
+    "host": "Hamza",
+    "created_at": 1783812829.9207292,
+    "max_players": 4,
+    "total_rounds": 5,
+    "current_round": 4,
+    "game_mode": "classic",
+    "timer_seconds": null,
+    "custom_scoring": null,
+    "tournament_code": null,
+    "status": "reveal",
+    "players": [
+      {
+        "name": "Hamza",
+        "role": null,
+        "score": 80,
+        "joined_at": 1783812829.9207337
+      },
+      {
+        "name": "Bot Aria",
+        "role": null,
+        "score": 150,
+        "joined_at": 1783812838.521112
+      },
+      {
+        "name": "Bot Zed",
+        "role": null,
+        "score": 280,
+        "joined_at": 1783812838.5211196
+      },
+      {
+        "name": "Bot Nova",
+        "role": null,
+        "score": 180,
+        "joined_at": 1783812838.521123
+      }
+    ],
+    "avatars": {
+      "Hamza": "\ud83e\udd81",
+      "Bot Aria": "\ud83e\udd16",
+      "Bot Zed": "\ud83e\udd16",
+      "Bot Nova": "\ud83e\udd16"
+    },
+    "bots": [
+      "Bot Aria",
+      "Bot Zed",
+      "Bot Nova"
+    ],
+    "chat": [],
+    "round": {
+      "roles": {
+        "Hamza": "Badshah",
+        "Bot Aria": "Chor",
+        "Bot Zed": "Wazeer",
+        "Bot Nova": "Sipahi"
+      },
+      "revealed_roles": [
+        "Badshah",
+        "Wazeer"
+      ],
+      "chor": "Bot Aria",
+      "hidden_pair": [
+        "Bot Aria",
+        "Bot Nova"
+      ],
+      "wazeer_guess": null,
+      "guess_correct": null
+    },
+    "history": [
+      {
+        "round": 1,
+        "roles": {
+          "Hamza": "Chor",
+          "Bot Aria": "Sipahi",
+          "Bot Zed": "Wazeer",
+          "Bot Nova": "Badshah"
+        },
+        "wazeer_guess": "Hamza",
+        "actual_chor": "Hamza",
+        "guess_correct": true,
+        "round_scores": {
+          "Hamza": 0,
+          "Bot Aria": 50,
+          "Bot Zed": 80,
+          "Bot Nova": 100
+        }
+      },
+      {
+        "round": 2,
+        "roles": {
+          "Hamza": "Chor",
+          "Bot Aria": "Sipahi",
+          "Bot Zed": "Badshah",
+          "Bot Nova": "Wazeer"
+        },
+        "wazeer_guess": "Hamza",
+        "actual_chor": "Hamza",
+        "guess_correct": true,
+        "round_scores": {
+          "Hamza": 0,
+          "Bot Aria": 50,
+          "Bot Zed": 100,
+          "Bot Nova": 80
+        }
+      },
+      {
+        "round": 3,
+        "roles": {
+          "Hamza": "Wazeer",
+          "Bot Aria": "Sipahi",
+          "Bot Zed": "Badshah",
+          "Bot Nova": "Chor"
+        },
+        "wazeer_guess": "Bot Nova",
+        "actual_chor": "Bot Nova",
+        "guess_correct": true,
+        "round_scores": {
+          "Hamza": 80,
+          "Bot Aria": 50,
+          "Bot Zed": 100,
+          "Bot Nova": 0
+        }
+      }
+    ],
+    "winner": null,
+    "history_recorded": false
+  }
+}
